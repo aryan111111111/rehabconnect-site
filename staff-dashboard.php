@@ -13,10 +13,10 @@
 <body>
   <div class="container">
     <h2>Staff Dashboard</h2>
-    <a href="appointment-requests.php">📌 View Appointment Requests</a>
-    <a href="confirmed-appointments.php">✅ Confirmed Appointments</a>
-    <a href="summary.php">📊 Summary</a>
-    <a href="export-today.php">📥 Export Today’s Appointments (CSV)</a>
+    <a href="appointment-requests.php"> View Appointment Requests</a>
+    <a href="confirmed-appointments.php"> Confirmed Appointments</a>
+    <a href="summary.php"> Summary</a>
+    <a href="export-today.php"> Export Today’s Appointments (CSV)</a>
   </div>
 </body>
 </html>
