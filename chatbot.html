@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Chatbot -RehabConnect Physiotherapy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">RehabConnect Physiotherapy - Dr. Shriya</h1>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="appointment.php" class="nav-link">Book Appointment</a>
+                <a href="chatbot.html" class="btn-nav active">Ask Our Chatbot</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero -->
+        <section class="chatbot-hero">
+            <div class="container">
+                <div class="chatbot-icon">🤖</div>
+                <h2>Ask Our Clinic Assistant</h2>
+                <p>Get quick answers about our clinic hours, services, and appointment booking.</p>
+            </div>
+        </section>
+
+        <!-- Chatbot Interface -->
+        <section class="chatbot-section">
+            <div class="container">
+                <div class="chatbot-container">
+                    <div class="chatbot-card">
+                        <div class="chatbot-info">
+                            <div class="info-box">
+                                <span class="info-icon"></span>
+                                <div>
+                                    <p><strong>Try asking about:</strong></p>
+                                    <p>• Clinic timing • Location • Services • Appointment booking • Doctor information</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="chatForm" class="chat-form">
+                            <label for="question">Your Question</label>
+                            <div class="input-group">
+                                <input type="text" id="question" placeholder="Type your question here..." required>
+                                <button type="submit" id="sendBtn">
+                                    <span id="sendText">Send</span>
+                                    <span id="loadingSpinner" class="spinner" style="display: none;">⏳</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div id="responseArea" class="response-area" style="display: none;">
+                            <div class="response-box">
+                                <div class="bot-avatar">🤖</div>
+                                <div>
+                                    <p><strong>Clinic Assistant</strong></p>
+                                    <p id="botResponse"></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chatbot-avatar">
+                            <div class="avatar-circle">🤖</div>
+                            <p>Your Virtual Assistant</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    
+
+                    <!-- Additional Help -->
+                    <div class="help-section">
+                        <div class="card">
+                            <h3>Need More Help?</h3>
+                            <p>Contact us directly for personalized assistance</p>
+                            <div class="contact-info">
+                                <span> 7768014940</span>
+                                <span> patilshriya333@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <span> 7768014940</span>
+                    <span> patilshriya333@gmail.com</span>
+                </div>
+                <p>&copy; 2025 RehabConnect Physiotherapy - Dr. Shriya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
